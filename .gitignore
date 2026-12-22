@@ -1,0 +1,7 @@
+.idea/
+.DS_Store
+__pycache__/
+
+# 本机或内部项目细则，不提交
+*.local.md
+.claude/
