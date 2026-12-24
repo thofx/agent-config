@@ -44,7 +44,7 @@ Antigravity 不展开文件引用（1.6.1 实测），所以它的规则是一�
 
 ### Hook `claude/hooks/`
 
-`fe-format.sh`：改完前端文件后自动执行 prettier 和 `eslint --fix`，依赖 `jq`。安装脚本只链接文件，不会启用它，需要在用到的前端项目的 `.claude/settings.local.json` 里配置：
+`fe-format.sh`：改完前端文件后自动执行 prettier（仅当 `package.json` 直接声明）和 `eslint --fix`，依赖 `jq`，项目需先装好依赖。安装脚本只链接文件，不会启用它，需要在用到的前端项目的 `.claude/settings.local.json` 里配置：
 
 ```json
 {
