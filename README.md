@@ -78,6 +78,8 @@ cd ~/projects/agent-config
 
 claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
 claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill
+# Antigravity 单独装一份，会自动转换 Claude 插件格式
+agy plugin install ~/.claude/plugins/marketplaces/ui-ux-pro-max-skill
 for p in superpowers context7 security-guidance gopls-lsp jdtls-lsp typescript-lsp pyright-lsp; do
   claude plugin install "${p}@claude-plugins-official"
 done
